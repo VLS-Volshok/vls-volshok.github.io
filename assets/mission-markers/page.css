@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: #191919;
+  color: #f3f3f3;
+  font: 16px/1.6 system-ui,sans-serif;
+  margin: 0;
+}
+
+main {
+  max-width: 980px;
+  margin: auto;
+  padding: 24px clamp(16px,4vw,48px) 64px;
+}
+
+h1,h2,h3 {
+  line-height: 1.2;
+}
+
+h2 {
+  margin-top: 1.7em;
+}
+
+h3 {
+  font-size: 1em;
+}
+
+article {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #353535;
+}
+
+article img {
+  width: 135px;
+  border-radius: 5px;
+}
+
+article p,article h3 {
+  margin: 4px 0;
+}
+
+figure {
+  margin: 20px 0;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+}
+
+.scroll {
+  overflow: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .94em;
+}
+
+th,td {
+  text-align: left;
+  vertical-align: top;
+  padding: 8px;
+  border-bottom: 1px solid #353535;
+}
+
+@media (max-width: 500px) {
+  article {
+    align-items: flex-start;
+  }
+  article img {
+    width: 85px;
+  }
+  table {
+    min-width: 540px;
+  }
+}
+
+.progress-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  text-align: center;
+}
+
+.progress-examples .progress-ring {
+  width: 90px;
+  margin: auto;
+}
+

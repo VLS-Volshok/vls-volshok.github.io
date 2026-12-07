@@ -1,0 +1,5 @@
+<svg width="90" viewBox="0 0 100 100" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" color="#f3f3f3" font-family="system-ui, sans-serif">
+  <circle cx="50" cy="50" r="37" stroke="#888" opacity=".18" stroke-width="7" fill="none"/>
+  <circle cx="50" cy="50" r="37" stroke="#60a5fa" stroke-width="7" fill="none" pathLength="100" stroke-dasharray="65 100" transform="rotate(-90 50 50)" stroke-linecap="round"/>
+  <text x="50" y="55" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor">65%</text>
+</svg>

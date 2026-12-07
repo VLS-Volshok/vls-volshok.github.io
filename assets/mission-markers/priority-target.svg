@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 185" role="img" aria-label="An allied Commander marks a geothermal plant for destruction" font-family="system-ui, sans-serif">
+  <rect width="340" height="185" rx="6" fill="#28342c"/>
+  <path d="M0 -40 Q150 -80 340 5" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 -22 Q150 -62 340 23" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 -4 Q150 -44 340 41" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 14 Q150 -26 340 59" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 32 Q150 -8 340 77" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 50 Q150 10 340 95" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 68 Q150 28 340 113" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 86 Q150 46 340 131" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 104 Q150 64 340 149" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 122 Q150 82 340 167" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 140 Q150 100 340 185" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 158 Q150 118 340 203" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 176 Q150 136 340 221" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <path d="M0 194 Q150 154 340 239" fill="none" stroke="#52604b" stroke-width="1.5" opacity=".35"/>
+  <g fill="#525a59" stroke="#858d86" stroke-width="1.5">
+    <rect x="59" y="45" width="27" height="24" rx="2"/>
+    <rect x="102" y="36" width="33" height="30" rx="2"/>
+    <rect x="64" y="100" width="27" height="18" rx="2"/>
+    <rect x="262" y="91" width="22" height="25" rx="2"/>
+    <rect x="261" y="33" width="25" height="25" rx="2"/>
+    <rect x="214" y="111" width="20" height="20" rx="2"/>
+  </g>
+  <g stroke="#a1a1aa" stroke-width="1.5" fill="#4b5563">
+    <rect x="177" y="48" width="49" height="42" rx="3"/>
+    <rect x="185" y="42" width="33" height="46" rx="5"/>
+    <ellipse cx="201.5" cy="52" rx="11" ry="8" fill="#fa9345"/>
+    <rect x="193" y="58" width="17" height="23" fill="#6b7280"/>
+  </g>
+  <circle cx="201" cy="67" r="39" stroke="#ef4444" stroke-width="1" opacity=".35" fill="none"/>
+  <circle cx="201" cy="67" r="32" stroke="#ef4444" stroke-width="2" fill="none" stroke-dasharray="8 5"/>
+  <path d="M201 15 V32 M201 102 V119 M149 67 H166 M236 67 H253" stroke="#ef4444" stroke-width="2"/>
+  <rect x="146" y="5" width="110" height="17" rx="3" fill="#381c1c"/>
+  <text x="201" y="17" fill="#fca5a5" font-size="9" text-anchor="middle">PRIORITY TARGET</text>
+  <rect x="9" y="136" width="322" height="40" rx="4" fill="#111820" fill-opacity=".96" stroke="#66717d" stroke-width=".6"/>
+  <rect x="16" y="143" width="28" height="26" rx="2" fill="#364352"/>
+  <circle cx="30" cy="150" r="5" fill="#98a7b8"/>
+  <path d="M20 166 Q20 155 30 155 Q40 155 40 166" fill="#98a7b8"/>
+  <text x="52" y="148" font-size="8" font-weight="bold" fill="#a5b4fc">ALLIED COMMANDER</text>
+  <text x="52" y="160" font-size="9" fill="#f1f5f9">Target their geothermal plant. The resulting</text>
+  <text x="52" y="170" font-size="9" fill="#f1f5f9">detonation should clear the surrounding defenses.</text>
+</svg>
