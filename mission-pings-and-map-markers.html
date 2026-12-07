@@ -150,8 +150,7 @@
       </figure>
       <h2>4. Temporary Pings vs. Persistent Markers</h2>
       <p>
-        There should be a distinction between temporarily directing the player's attention toward
-        something and persistently marking an objective.
+        We also need temporarily and persist marks.
       </p>
       <div class="scroll">
         <table>
@@ -170,7 +169,7 @@
             </tr>
             <tr>
               <td>Duration</td>
-              <td>A few seconds</td>
+              <td>10 Seconds (?)</td>
               <td>Until explicitly removed</td>
             </tr>
             <tr>
@@ -192,32 +191,12 @@
         </table>
       </div>
       <p>
-        Both should be available to mission designers independently. A persistent marker could also
+        Both be available independently, and can switch into each other. So a persistent marker could also
         be accompanied by an initial ping when it first appears.
       </p>
-      <h2>5. Tutorial Use Cases</h2>
+      <h2>5. Narrative and Dialogue Integration</h2>
       <p>
-        The tutorial will rely particularly heavily on these features. Markers allow us to teach
-        mechanics in context, rather than expecting new players to recognize unfamiliar units,
-        buildings, or terrain features.
-      </p>
-      <p>Examples include:</p>
-      <ul>
-        <li>Highlighting the player's Commander at the beginning of a mission.</li>
-        <li>Highlighting metal deposits when introducing Metal Extractors.</li>
-        <li>Highlighting geothermal vents when introducing geothermal power generation.</li>
-        <li>Marking suitable locations for constructing defensive structures.</li>
-        <li>Highlighting damaged units when introducing repair mechanics.</li>
-        <li>Highlighting wreckage when introducing reclamation.</li>
-        <li>Identifying enemy structures when introducing targeting and attack commands.</li>
-        <li>Highlighting newly acquired units when transferring control to the player.</li>
-        <li>Marking an area when teaching movement, positioning, or area commands.</li>
-        <li>Highlighting an enemy unit to demonstrate its capabilities or weaknesses.</li>
-      </ul>
-      <h2>6. Narrative and Dialogue Integration</h2>
-      <p>
-        Markers should be independently triggerable alongside character dialogue, allowing the
-        player to understand what characters are referring to without requiring a cinematic or
+        Markers should be independently triggerable alongside character dialogue, help show what characters are referring to without requiring a cinematic or
         forced camera movement.
       </p>
       <figure>
@@ -226,12 +205,9 @@
         <figcaption>The relevant structure is highlighted as the dialogue is delivered.</figcaption>
       </figure>
       <p>
-        Other narrative applications include identifying the source of a mysterious signal,
-        highlighting a newly discovered enemy, directing attention toward arriving reinforcements,
-        or identifying a specific character's unit during a conversation.
+        Other stuff like identifying the source of a mysterious signal, highlighting a new enemy, attention toward reinforcements, identifying a unit during a conversation, etc
       </p>
-      <p>This also reduces the amount of dialogue necessary to communicate gameplay instructions.</p>
-      <h2>7. Marker Progress Indicators</h2>
+      <h2>6. Marker Progress Indicators</h2>
       <p>Certain objectives would benefit from displaying progress directly on their associated marker.</p>
       <p>Examples:</p>
       <ul>
@@ -259,9 +235,8 @@
         </figure>
       </div>
       <p>
-        Progress indicators should ideally be driven by Mission API variables, counters, or timers
-        rather than being tied to a specific gameplay mechanic. This would allow the same visual
-        system to support a wide variety of custom objectives.
+        Progress indicators should ideally be driven by Mission API variables, counters, or timers.
+    
       </p>
       <h2>8. Marker Management and Expected Functionality</h2>
       <p>Mission designers should ideally have control over the following properties:</p>
@@ -292,7 +267,7 @@
             </tr>
             <tr>
               <td>World Visibility</td>
-              <td>Whether the marker appears on the battlefield.</td>
+              <td>Whether the marker appears on in game terrain.</td>
             </tr>
             <tr>
               <td>Minimap Visibility</td>
@@ -305,101 +280,18 @@
             <tr>
               <td>Progress</td>
               <td>Optional counter, percentage, or timer.</td>
-            </tr>
+            </tr>      
             <tr>
-              <td>Animation</td>
-              <td>Optional pulsing, flashing, or other attention effects.</td>
-            </tr>
-            <tr>
-              <td>Visibility Conditions</td>
-              <td>Whether a marker respects fog of war.</td>
+              <td>Shroud/FoW</td>
+              <td>Whether a marker respects Shroud/FoW.</td>
             </tr>
             <tr>
               <td>Removal</td>
-              <td>Explicit removal through a Mission API action.</td>
+              <td> What removes it.</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p>
-        Markers should be independent of objective and trigger logic. Displaying a marker should not
-        automatically create an objective, and removing a marker should not automatically complete
-        one.
-      </p>
-      <p>
-        This allows mission designers to use markers for objectives, dialogue, tutorials, warnings,
-        and general visual guidance without requiring separate implementations for each use case.
-      </p>
-      <h2>9. Suggested Implementation Priorities</h2>
-      <div class="scroll">
-        <table>
-          <thead>
-            <tr>
-              <th>Priority</th>
-              <th>Feature</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>P0</td>
-              <td>Add terrain markers</td>
-            </tr>
-            <tr>
-              <td>P0</td>
-              <td>Add unit-attached markers</td>
-            </tr>
-            <tr>
-              <td>P0</td>
-              <td>Add area markers</td>
-            </tr>
-            <tr>
-              <td>P0</td>
-              <td>Remove markers by ID</td>
-            </tr>
-            <tr>
-              <td>P0</td>
-              <td>Basic marker types</td>
-            </tr>
-            <tr>
-              <td>P0</td>
-              <td>Battlefield and minimap visibility</td>
-            </tr>
-            <tr>
-              <td>P1</td>
-              <td>Temporary animated pings</td>
-            </tr>
-            <tr>
-              <td>P1</td>
-              <td>Custom labels</td>
-            </tr>
-            <tr>
-              <td>P1</td>
-              <td>Progress indicators</td>
-            </tr>
-            <tr>
-              <td>P1</td>
-              <td>Fog-of-war visibility controls</td>
-            </tr>
-            <tr>
-              <td>P2</td>
-              <td>Additional visual effects and animations</td>
-            </tr>
-            <tr>
-              <td>P2</td>
-              <td>Update existing markers without removing and recreating them</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p>
-        <b>Implementation scope:</b> The current GitHub ticket (#535) specifically defines
-        <code>AddAreaMarker</code> with <code>markerID</code>, <code>area</code>, and
-        <code>markerType</code> parameters, with drawing initially handled through a LuaUI event for
-        a future widget to consume. The additional properties, visual concepts, and priorities above
-        are proposed design requirements for the broader Mission Ping / Map Marker feature, not
-        confirmed existing API functionality. Moving markers attached to units should also remain
-        distinct from moving trigger regions.
-      </p>
     </main>
   </body>
 </html>
