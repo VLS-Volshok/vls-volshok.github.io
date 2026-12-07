@@ -12,13 +12,6 @@
       <p>
        We need to visually communicate objectives, locations, threats, and instructions directly on the battlefield and minimap.
       </p>
-      <p>
-        This is particularly important for the tutorial and campaign, where players may be
-        unfamiliar with certain units, mechanics, or terrain. Rather than relying entirely on
-        written instructions or dialogue, mission designers should be able to direct the player's
-        attention through visual indicators without interrupting gameplay or taking control of the
-        camera.
-      </p>
       <h2>1. Marker Attachment Types</h2>
       <article>
         <img alt="Terrain / Point Marker" src="assets/mission-markers/terrain-marker.png">
@@ -26,7 +19,7 @@
           <h3>Terrain / Point Marker</h3>
           <p>
             A marker attached to a fixed position on the map. Used to identify a specific
-            destination, resource deposit, point of interest, or event location.
+            destination, mex, geo, POI, or other event location.
           </p>
         </div>
       </article>
@@ -35,8 +28,8 @@
         <div>
           <h3>Unit Marker</h3>
           <p>
-            A marker attached directly to a unit or structure. The marker follows the unit as it
-            moves, allowing the player to continuously identify important targets or friendly units.
+            A marker attached directly to a unit,structure, or feature(actually not sure if features can move). The marker follows the unit as it
+            moves, allowing the player to continuously identify important units.
           </p>
         </div>
       </article>
@@ -45,9 +38,7 @@
         <div>
           <h3>Area Marker</h3>
           <p>
-            A marker attached to a defined Mission API area. Rather than identifying a single point,
-            it communicates the boundaries of a region in which the player is expected to perform an
-            action.
+            A marker attached to a defined area. Rather than identifying a single point, it communicates the region where the player needs to do stuff.
           </p>
         </div>
       </article>
@@ -80,7 +71,7 @@
             <tr>
               <td>Defense objectives</td>
               <td>Unit / Area</td>
-              <td>Defend an allied Commander or forward outpost.</td>
+              <td>Defend an allied Commander or independent base (CM04)</td>
             </tr>
             <tr>
               <td>Escort objectives</td>
@@ -90,7 +81,7 @@
             <tr>
               <td>Capture objectives</td>
               <td>Unit / Area</td>
-              <td>Capture an enemy installation or secure a strategic position.</td>
+              <td>Capture enemy basilisks(AM01)</td>
             </tr>
             <tr>
               <td>Reclamation objectives</td>
@@ -115,7 +106,7 @@
             <tr>
               <td>Resource collection</td>
               <td>Terrain / Unit</td>
-              <td>Collect Tenebrium caches or locate metal deposits.</td>
+              <td>Collect Tenebrium caches or locate mexes/wrecks/etc</td>
             </tr>
             <tr>
               <td>Reinforcements</td>
@@ -135,12 +126,12 @@
             <tr>
               <td>Narrative points of interest</td>
               <td>Terrain / Unit / Area</td>
-              <td>Investigate abandoned structures, wreckage, or unusual activity.</td>
+              <td>Investigate abandoned structures, wreckage, or unusual activity. Lotta optional obejectives will have this</td>
             </tr>
             <tr>
               <td>Restricted areas</td>
               <td>Area</td>
-              <td>Warn the player against entering a dangerous or prohibited region.</td>
+              <td>Warn the player against entering a dangerous region. (lava rising)</td>
             </tr>
             <tr>
               <td>Objective progress</td>
@@ -152,9 +143,7 @@
       </div>
       <h2>3. Marker Types and Visual Communication</h2>
       <p>
-        Ideally, mission designers should be able to specify different marker types depending on the
-        intended purpose. This allows players to distinguish between different instructions without
-        needing to read the accompanying dialogue or objective text.
+        This is very much a lower priority thing, but but modern RTS games specify different marker types depending. Looks cleaner and gives more info. This also kinda lines up with the pingwheel in a way, so also maybe consider where they would intersect?
       </p>
       <figure>
         <img alt="Conceptual marker examples: primary and secondary objectives, attack or destroy, defend or protect, construct or repair, attention or tutorial, danger or warning, move or extract, and progress indicator. Final iconography and colors should follow the BAR UI design language." src="assets/mission-markers/marker-types.png">
